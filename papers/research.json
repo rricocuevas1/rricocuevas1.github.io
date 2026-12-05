@@ -1,6 +1,5 @@
 [
     {
-        "id": "C3",
         "title": "HERDGNN: Hybrid Error-Guided Regularization with Deviation for Highly Imbalanced Classification in Dynamic Graphs",
         "authors": ["Vahid Shahrivari Joghan", "Ramon Rico", "Ioana Hulpus", "Yannis Velegrakis"],
         "venue": "CIKM",
@@ -11,7 +10,6 @@
         ]
     },
     {
-        "id": "C2",
         "title": "Translating Latent Representations for Money Laundering Detection",
         "authors": ["Ramon Rico", "Ioana Hulpus", "Stan Leisink", "Boyang Zhao", "Yannis Velegrakis"],
         "venue": "IJCAI",
@@ -22,12 +20,11 @@
         ]
     },
     {
-        "id": "C1",
         "title": "Stochastic Submodular Data Forgetting",
         "authors": ["Ramon Rico", "Arno Siebes", "Yannis Velegrakis"],
         "venue": "SIGMOD",
         "topic": "Data Forgetting",
-        "year": "2025",
+        "year": "2026",
         "links": [
             { "label": "DOI", "url": "https://doi.org/10.1145/3769830" }
         ]

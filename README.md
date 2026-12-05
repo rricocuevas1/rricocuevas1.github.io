@@ -17,7 +17,6 @@ A publication entry looks like this:
 
 ```json
 {
-    "id": "C4",
     "title": "Paper title",
     "authors": ["Ramon Rico", "Co Author"],
     "venue": "Venue",

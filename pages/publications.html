@@ -77,19 +77,19 @@
 				<div class="tab-content">
 					<div class="tab-pane" id="research">
 						<table id="researchTable" class="table table-hover" width="100%">
-							<thead><tr><th>ID</th><th>Title</th><th>Authors</th><th>Venue</th><th>Topic</th><th>Year</th><th>Link</th></tr></thead>
+							<thead><tr><th>Title</th><th>Authors</th><th>Venue</th><th>Topic</th><th>Year</th><th>Link</th></tr></thead>
 							<tbody></tbody>
 						</table>
 					</div>
 					<div class="tab-pane" id="tutorials">
 						<table id="tutorialsTable" class="table table-hover" width="100%">
-							<thead><tr><th>ID</th><th>Title</th><th>Authors</th><th>Venue</th><th>Topic</th><th>Year</th><th>Link</th></tr></thead>
+							<thead><tr><th>Title</th><th>Authors</th><th>Venue</th><th>Topic</th><th>Year</th><th>Link</th></tr></thead>
 							<tbody></tbody>
 						</table>
 					</div>
 					<div class="tab-pane active" id="all">
 						<table id="allTable" class="table table-hover" width="100%">
-							<thead><tr><th>ID</th><th>Title</th><th>Authors</th><th>Venue</th><th>Topic</th><th>Year</th><th>Link</th></tr></thead>
+							<thead><tr><th>Title</th><th>Authors</th><th>Venue</th><th>Topic</th><th>Year</th><th>Link</th></tr></thead>
 							<tbody></tbody>
 						</table>
 					</div>
@@ -142,7 +142,6 @@
 						return author === ME ? '<b>' + escapeHtml(author) + '</b>' : escapeHtml(author);
 					}).join(', ');
 					return '<tr>' +
-						'<td>' + escapeHtml(paper.id) + '</td>' +
 						'<td>' + escapeHtml(paper.title) + '</td>' +
 						'<td>' + authors + '</td>' +
 						'<td>' + escapeHtml(paper.venue) + '</td>' +
@@ -154,21 +153,20 @@
 
 				$(tableId + ' tbody').html(rows);
 				$(tableId).DataTable({
-					order: [[5, 'desc']],
+					order: [[4, 'desc']],
 					paging: false,
 					searching: true,
 					info: false,
 					autoWidth: false,
 					columnDefs: [
-						{ orderable: true, targets: [0, 1, 5] },
+						{ orderable: true, targets: [0, 4] },
 						{ orderable: false, targets: '_all' },
-						{ width: '5%', targets: 0 },
-						{ width: '32%', targets: 1 },
-						{ width: '25%', targets: 2 },
-						{ width: '13%', targets: 3 },
-						{ width: '15%', targets: 4 },
-						{ width: '5%', targets: 5 },
-						{ width: '5%', targets: 6 }
+						{ width: '35%', targets: 0 },
+						{ width: '27%', targets: 1 },
+						{ width: '13%', targets: 2 },
+						{ width: '15%', targets: 3 },
+						{ width: '5%', targets: 4 },
+						{ width: '5%', targets: 5 }
 					]
 				});
 			}

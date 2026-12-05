@@ -42,15 +42,14 @@
     border: 0;
     padding: 2px 4px;
   }
-  .publications table td:nth-child(1),
-  .publications table td:nth-child(5) {
+  .publications table td:nth-child(4) {
     display: none;
   }
-  .publications table td:nth-child(2) {
+  .publications table td:nth-child(1) {
     font-weight: bold;
   }
-  .publications table td:nth-child(4),
-  .publications table td:nth-child(6) {
+  .publications table td:nth-child(3),
+  .publications table td:nth-child(5) {
     display: inline-block;
     width: auto !important;
     color: #666;
@@ -58,6 +57,6 @@
 }
 
 /* Venue column in the publication tables. */
-.publications table td:nth-child(4) {
+.publications table td:nth-child(3) {
   font-weight: bold;
 }
