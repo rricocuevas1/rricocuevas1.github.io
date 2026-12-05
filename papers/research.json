@@ -15,7 +15,7 @@
         "title": "Translating Latent Representations for Money Laundering Detection",
         "authors": ["Ramon Rico", "Ioana Hulpus", "Stan Leisink", "Boyang Zhao", "Yannis Velegrakis"],
         "venue": "IJCAI",
-        "topic": "Money Laundering Detection",
+        "topic": "Financial Crime Detection",
         "year": "2026",
         "links": [
             { "label": "DOI", "url": "https://doi.org/10.24963/ijcai.2026/723" }
