@@ -39,3 +39,7 @@ Then visit <http://localhost:8000>.
 ## Credits
 
 The design is adapted from the [website of Konstantinos Nikoletos](https://github.com/Nikoletos-K/Nikoletos-K.github.io), used under the MIT License (see `LICENSE`). The background animation is [particles.js](https://github.com/VincentGarreau/particles.js) (MIT, see `js/particles.LICENSE.md`).
+
+## Browser caching
+
+GitHub Pages lets browsers keep files for 10 minutes. After changing `css/custom.css` or `js/main.js`, raise the `?v=` number on their links in `index.html` and `pages/publications.html` so visitors get the new version straight away.
