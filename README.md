@@ -21,7 +21,6 @@ A publication entry looks like this:
     "title": "Paper title",
     "authors": ["Ramon Rico", "Co Author"],
     "venue": "Venue",
-    "acceptance": "25%",
     "topic": "Topic",
     "year": "2027",
     "links": [{ "label": "DOI", "url": "https://doi.org/..." }]

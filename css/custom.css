@@ -41,59 +41,29 @@
     width: 100% !important;
   }
   .publications table tr {
-    display: flex;
-    flex-wrap: wrap;
     padding: 14px 0;
     border-bottom: 1px solid #ddd;
   }
-  /* Card order: title, authors, venue and year on one line, acceptance rate, link. */
-  .publications table td:nth-child(2) { order: 1; }
-  .publications table td:nth-child(3) { order: 2; }
-  .publications table td:nth-child(4) { order: 3; }
-  .publications table td:nth-child(7) { order: 4; }
-  .publications table td:nth-child(5) { order: 5; }
-  .publications table td:nth-child(8) { order: 6; }
   .publications table.dataTable tbody td {
     border: 0;
     padding: 2px 4px;
   }
   .publications table td:nth-child(1),
-  .publications table td:nth-child(6),
-  .publications table td:nth-child(5):empty {
+  .publications table td:nth-child(5) {
     display: none;
   }
   .publications table td:nth-child(2) {
     font-weight: bold;
   }
   .publications table td:nth-child(4),
-  .publications table td:nth-child(7) {
+  .publications table td:nth-child(6) {
+    display: inline-block;
     width: auto !important;
     color: #666;
-  }
-  .publications table td:nth-child(7) {
-    flex-grow: 1;
-  }
-  .publications table td:nth-child(5) {
-    color: #666;
-  }
-  .publications table td:nth-child(5)::before {
-    content: "Acceptance rate: ";
   }
 }
 
 /* Venue column in the publication tables. */
 .publications table td:nth-child(4) {
   font-weight: bold;
-}
-
-/* Acceptance rate column: centred, with a dash where no rate is recorded. */
-@media screen and (min-width: 768px) {
-  .publications table th:nth-child(5),
-  .publications table td:nth-child(5) {
-    text-align: center;
-  }
-  .publications table td:nth-child(5):empty::before {
-    content: "\2013";
-    color: #9c9c9c;
-  }
 }
