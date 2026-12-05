@@ -2,7 +2,7 @@
     {
         "id": "C3",
         "title": "HERDGNN: Hybrid Error-Guided Regularization with Deviation for Highly Imbalanced Classification in Dynamic Graphs",
-        "authors": ["Vahid Shahrivari Joghan", "Ramón Rico", "Ioana Hulpus", "Yannis Velegrakis"],
+        "authors": ["Vahid Shahrivari Joghan", "Ramon Rico", "Ioana Hulpus", "Yannis Velegrakis"],
         "venue": "ACM CIKM",
         "topic": "Dynamic Graphs, Imbalanced Classification",
         "year": "2026",
@@ -13,7 +13,7 @@
     {
         "id": "C2",
         "title": "Translating Latent Representations for Money Laundering Detection",
-        "authors": ["Ramón Rico", "Ioana Hulpus", "Stan Leisink", "Boyang Zhao", "Yannis Velegrakis"],
+        "authors": ["Ramon Rico", "Ioana Hulpus", "Stan Leisink", "Boyang Zhao", "Yannis Velegrakis"],
         "venue": "IJCAI",
         "topic": "Money Laundering Detection",
         "year": "2026",
@@ -24,7 +24,7 @@
     {
         "id": "C1",
         "title": "Stochastic Submodular Data Forgetting",
-        "authors": ["Ramón Rico", "Arno Siebes", "Yannis Velegrakis"],
+        "authors": ["Ramon Rico", "Arno Siebes", "Yannis Velegrakis"],
         "venue": "ACM SIGMOD (PACMMOD 3(6))",
         "topic": "Data Forgetting, Submodular Optimisation",
         "year": "2025",

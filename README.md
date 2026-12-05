@@ -1,6 +1,6 @@
 # rricocuevas1.github.io
 
-Personal website of Ramón Rico Cuevas, served by GitHub Pages at <https://rricocuevas1.github.io>.
+Personal website of Ramon Rico, served by GitHub Pages at <https://rricocuevas1.github.io>.
 
 It is a static site with no build step: edit the files and push to `main`.
 
@@ -19,7 +19,7 @@ A publication entry looks like this:
 {
     "id": "C4",
     "title": "Paper title",
-    "authors": ["Ramón Rico", "Co Author"],
+    "authors": ["Ramon Rico", "Co Author"],
     "venue": "Venue",
     "topic": "Topic",
     "year": "2027",
