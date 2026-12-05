@@ -62,3 +62,8 @@
     color: #666;
   }
 }
+
+/* Venue column in the publication tables. */
+.publications table td:nth-child(4) {
+  font-weight: bold;
+}

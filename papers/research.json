@@ -3,7 +3,7 @@
         "id": "C3",
         "title": "HERDGNN: Hybrid Error-Guided Regularization with Deviation for Highly Imbalanced Classification in Dynamic Graphs",
         "authors": ["Vahid Shahrivari Joghan", "Ramon Rico", "Ioana Hulpus", "Yannis Velegrakis"],
-        "venue": "ACM CIKM",
+        "venue": "CIKM",
         "topic": "Dynamic Graphs, Imbalanced Classification",
         "year": "2026",
         "links": [
@@ -25,7 +25,7 @@
         "id": "C1",
         "title": "Stochastic Submodular Data Forgetting",
         "authors": ["Ramon Rico", "Arno Siebes", "Yannis Velegrakis"],
-        "venue": "ACM SIGMOD (PACMMOD 3(6))",
+        "venue": "SIGMOD",
         "topic": "Data Forgetting, Submodular Optimisation",
         "year": "2025",
         "links": [
