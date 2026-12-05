@@ -174,7 +174,8 @@
 			}
 
 			var requests = Object.keys(files).map(function (key) {
-				return $.getJSON(files[key]).then(function (papers) {
+				// The timestamp stops the browser from showing a cached copy of the list.
+				return $.getJSON(files[key] + '?v=' + Date.now()).then(function (papers) {
 					populateTable(papers, '#' + key + 'Table');
 					return papers;
 				});
