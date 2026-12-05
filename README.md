@@ -10,6 +10,7 @@ It is a static site with no build step: edit the files and push to `main`.
 | --- | --- |
 | Bio, links, contact | `index.html` |
 | Profile photo | replace `images/profile.jpg` |
+| CV | replace `files/CV_Ramon_Rico.pdf` (keep the file name) |
 | Publications | add an entry to `papers/research.json` or `papers/tutorials.json` |
 | Small style tweaks | `css/custom.css` |
 
