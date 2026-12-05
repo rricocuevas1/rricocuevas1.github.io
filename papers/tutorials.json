@@ -1,0 +1,13 @@
+[
+    {
+        "id": "T1",
+        "title": "New Trends in Data Forgetting for Sustainable Data Management",
+        "authors": ["Ramón Rico", "Arno Siebes", "Yannis Velegrakis"],
+        "venue": "VLDB (PVLDB 18(12))",
+        "topic": "Data Forgetting, Sustainable Data Management",
+        "year": "2025",
+        "links": [
+            { "label": "DOI", "url": "https://doi.org/10.14778/3750601.3750697" }
+        ]
+    }
+]

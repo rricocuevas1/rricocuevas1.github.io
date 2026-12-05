@@ -1,0 +1,64 @@
+/* Site-specific overrides on top of the template's style.css. */
+
+/* The portrait is small, so the circle is kept at a size where it stays sharp. */
+#home .display-tc .profile-thumb,
+.fh5co-cover .display-tc .profile-thumb {
+  height: 200px;
+  width: 200px;
+  background-position: center 15%;
+}
+
+.bio-quote {
+  color: #9c9c9c;
+  font-style: italic;
+  margin-top: 30px;
+}
+
+.publications .profile-links > li {
+  padding: 0 8px;
+}
+
+#home .fh5co-social-icons {
+  margin-top: 20px;
+}
+
+/* Publication tables: on phones each paper becomes a stacked card
+   (title, authors, venue and year, link) so nothing is cut off. */
+.publications .tab-pane {
+  overflow-x: auto;
+}
+
+@media screen and (max-width: 767px) {
+  .publications table thead {
+    display: none;
+  }
+  .publications table,
+  .publications table tbody,
+  .publications table tr,
+  .publications table td {
+    display: block;
+    box-sizing: border-box;
+    width: 100% !important;
+  }
+  .publications table tr {
+    padding: 14px 0;
+    border-bottom: 1px solid #ddd;
+  }
+  .publications table.dataTable tbody td {
+    border: 0;
+    padding: 2px 4px;
+  }
+  .publications table td:nth-child(1),
+  .publications table td:nth-child(5) {
+    display: none;
+  }
+  .publications table td:nth-child(2) {
+    font-weight: bold;
+  }
+  .publications table td:nth-child(4),
+  .publications table td:nth-child(6) {
+    display: inline-block;
+    width: auto !important;
+    color: #666;
+  }
+}

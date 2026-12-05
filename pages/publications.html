@@ -1,0 +1,193 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>Publications | Ramón Rico Cuevas</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="Ramón Rico Cuevas">
+	<meta name="description" content="Publications of Ramón Rico Cuevas, PhD Candidate at Utrecht University.">
+
+	<meta property="og:title" content="Publications | Ramón Rico Cuevas">
+	<meta property="og:description" content="Publications of Ramón Rico Cuevas, PhD Candidate at Utrecht University.">
+	<meta property="og:image" content="https://rricocuevas1.github.io/images/profile.jpg">
+	<meta property="og:url" content="https://rricocuevas1.github.io/pages/publications.html">
+	<meta property="og:type" content="profile">
+	<meta name="twitter:card" content="summary">
+
+	<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+	<link rel="stylesheet" href="../css/animate.css">
+	<link rel="stylesheet" href="../css/icomoon.css">
+	<link rel="stylesheet" href="../css/bootstrap.css">
+	<link rel="stylesheet" href="../css/style.css">
+	<link rel="stylesheet" href="../css/custom.css">
+
+	<script src="../js/modernizr-2.6.2.min.js"></script>
+</head>
+
+<body>
+
+	<nav class="navbar navbar-fixed navbar-inverse" style="z-index:999;">
+		<div class="container">
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar" aria-label="Menu">
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+				<a class="navbar-brand logo" href="../index.html">Ramón Rico</a>
+			</div>
+			<div class="collapse navbar-collapse" id="myNavbar">
+				<ul class="nav navbar-nav">
+					<li><a class="hoverable" href="../index.html#about">Bio</a></li>
+					<li><a class="hoverable" href="./publications.html">Publications</a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+	<div style="padding-top: 50px"></div>
+
+	<div id="page">
+		<div id="about" class="animate-box">
+
+			<div class="container publications">
+
+				<div class="row animate-box">
+					<div class="col-md-8 col-md-offset-2 text-center fh5co-heading">
+						<h2>Publications</h2>
+						<ul class="list-inline profile-links">
+							<li><a href="https://scholar.google.com/citations?user=bePjvwgAAAAJ&hl=en">Google Scholar</a></li>
+							<li><a href="https://dblp.org/pid/19/1940.html">DBLP</a></li>
+							<li><a href="https://www.uu.nl/staff/RRicoCuevas/Publications">Utrecht University</a></li>
+						</ul>
+					</div>
+				</div>
+
+				<ul class="nav nav-tabs" role="tablist">
+					<li class="active"><a href="#research" role="tab" data-toggle="tab">Conference &amp; Journal Papers</a></li>
+					<li><a href="#tutorials" role="tab" data-toggle="tab">Tutorials</a></li>
+					<li><a href="#all" role="tab" data-toggle="tab">All</a></li>
+				</ul>
+
+				<div class="tab-content">
+					<div class="tab-pane active" id="research">
+						<table id="researchTable" class="table table-hover" width="100%">
+							<thead><tr><th>ID</th><th>Title</th><th>Authors</th><th>Venue</th><th>Topic</th><th>Year</th><th>Link</th></tr></thead>
+							<tbody></tbody>
+						</table>
+					</div>
+					<div class="tab-pane" id="tutorials">
+						<table id="tutorialsTable" class="table table-hover" width="100%">
+							<thead><tr><th>ID</th><th>Title</th><th>Authors</th><th>Venue</th><th>Topic</th><th>Year</th><th>Link</th></tr></thead>
+							<tbody></tbody>
+						</table>
+					</div>
+					<div class="tab-pane" id="all">
+						<table id="allTable" class="table table-hover" width="100%">
+							<thead><tr><th>ID</th><th>Title</th><th>Authors</th><th>Venue</th><th>Topic</th><th>Year</th><th>Link</th></tr></thead>
+							<tbody></tbody>
+						</table>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</div>
+
+	<div id="fh5co-footer">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12 text-center">
+					<p><i class="far fa-copyright"></i> <span id="currentYear"></span> Ramón Rico Cuevas. <br>Design adapted from the <a href="https://github.com/Nikoletos-K/Nikoletos-K.github.io">website of Konstantinos Nikoletos</a>.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="gototop js-top">
+		<a href="#" class="js-gotop" aria-label="Back to top"><i class="icon-arrow-up22"></i></a>
+	</div>
+
+	<script src="../js/jquery.min.js"></script>
+	<script src="../js/jquery.easing.1.3.js"></script>
+	<script src="../js/bootstrap.min.js"></script>
+	<script src="../js/jquery.waypoints.min.js"></script>
+	<script src="../js/main.js"></script>
+	<script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+	<script>
+		// The tables are filled from the JSON files in /papers. To add a paper, add an entry there.
+		$(function () {
+			var ME = 'Ramón Rico';
+			var files = {
+				research: '../papers/research.json',
+				tutorials: '../papers/tutorials.json'
+			};
+
+			function escapeHtml(text) {
+				return $('<div>').text(text == null ? '' : String(text)).html();
+			}
+
+			function populateTable(papers, tableId) {
+				var rows = papers.map(function (paper) {
+					var links = (paper.links || []).map(function (link) {
+						return '<a href="' + escapeHtml(link.url) + '" target="_blank" rel="noopener">[' + escapeHtml(link.label) + ']</a>';
+					}).join(' ');
+					var authors = (paper.authors || []).map(function (author) {
+						return author === ME ? '<b>' + escapeHtml(author) + '</b>' : escapeHtml(author);
+					}).join(', ');
+					return '<tr>' +
+						'<td>' + escapeHtml(paper.id) + '</td>' +
+						'<td>' + escapeHtml(paper.title) + '</td>' +
+						'<td>' + authors + '</td>' +
+						'<td>' + escapeHtml(paper.venue) + '</td>' +
+						'<td>' + escapeHtml(paper.topic) + '</td>' +
+						'<td>' + escapeHtml(paper.year) + '</td>' +
+						'<td>' + links + '</td>' +
+						'</tr>';
+				}).join('');
+
+				$(tableId + ' tbody').html(rows);
+				$(tableId).DataTable({
+					order: [[5, 'desc']],
+					paging: false,
+					searching: true,
+					info: false,
+					autoWidth: false,
+					columnDefs: [
+						{ orderable: true, targets: [0, 1, 5] },
+						{ orderable: false, targets: '_all' },
+						{ width: '5%', targets: 0 },
+						{ width: '32%', targets: 1 },
+						{ width: '25%', targets: 2 },
+						{ width: '13%', targets: 3 },
+						{ width: '15%', targets: 4 },
+						{ width: '5%', targets: 5 },
+						{ width: '5%', targets: 6 }
+					]
+				});
+			}
+
+			var requests = Object.keys(files).map(function (key) {
+				return $.getJSON(files[key]).then(function (papers) {
+					populateTable(papers, '#' + key + 'Table');
+					return papers;
+				});
+			});
+
+			$.when.apply($, requests).done(function () {
+				var all = [];
+				for (var i = 0; i < arguments.length; i++) { all = all.concat(arguments[i]); }
+				populateTable(all, '#allTable');
+			}).fail(function () {
+				$('.tab-content').html('<p class="text-center">The publication list could not be loaded. Please see my <a href="https://scholar.google.com/citations?user=bePjvwgAAAAJ&hl=en">Google Scholar profile</a>.</p>');
+			});
+		});
+	</script>
+</body>
+</html>

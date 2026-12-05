@@ -1,0 +1,42 @@
+# rricocuevas1.github.io
+
+Personal website of Ramón Rico Cuevas, served by GitHub Pages at <https://rricocuevas1.github.io>.
+
+It is a static site with no build step: edit the files and push to `main`.
+
+## Editing
+
+| To change | Edit |
+| --- | --- |
+| Bio, links, contact | `index.html` |
+| Profile photo | replace `images/profile.jpg` |
+| Publications | add an entry to `papers/research.json` or `papers/tutorials.json` |
+| Small style tweaks | `css/custom.css` |
+
+A publication entry looks like this:
+
+```json
+{
+    "id": "C4",
+    "title": "Paper title",
+    "authors": ["Ramón Rico", "Co Author"],
+    "venue": "Venue",
+    "topic": "Topic",
+    "year": "2027",
+    "links": [{ "label": "DOI", "url": "https://doi.org/..." }]
+}
+```
+
+## Previewing locally
+
+The publications page loads its JSON over HTTP, so open the site through a local server:
+
+```sh
+python3 -m http.server 8000
+```
+
+Then visit <http://localhost:8000>.
+
+## Credits
+
+The design is adapted from the [website of Konstantinos Nikoletos](https://github.com/Nikoletos-K/Nikoletos-K.github.io), used under the MIT License (see `LICENSE`). The background animation is [particles.js](https://github.com/VincentGarreau/particles.js) (MIT, see `js/particles.LICENSE.md`).
